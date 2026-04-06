@@ -1,0 +1,31 @@
+{
+  "version": 2,
+  "framework": null,
+  "outputDirectory": "public",
+  "functions": {
+    "api/*.js": {
+      "maxDuration": 300
+    }
+  },
+  "rewrites": [
+    { "source": "/api/search",        "destination": "/api/search.js" },
+    { "source": "/api/request-audio", "destination": "/api/request-audio.js" },
+    { "source": "/api/check-cache",   "destination": "/api/check-cache.js" },
+    { "source": "/api/health",        "destination": "/api/health.js" },
+    { "source": "/",                  "destination": "/dashboard.html" },
+    { "source": "/dashboard",         "destination": "/dashboard.html" },
+    { "source": "/welcome",           "destination": "/dashboard.html" },
+    { "source": "/beranda",           "destination": "/index.html" },
+    { "source": "/radio",             "destination": "/index.html" },
+    { "source": "/party",             "destination": "/index.html" },
+    { "source": "/chart",             "destination": "/index.html" },
+    { "source": "/karaoke",           "destination": "/index.html" },
+    { "source": "/chat",              "destination": "/index.html" },
+    { "source": "/wrapped",           "destination": "/index.html" },
+    { "source": "/capsule",           "destination": "/index.html" },
+    { "source": "/explore",           "destination": "/index.html" },
+    { "source": "/profil",            "destination": "/index.html" },
+    { "source": "/admin",             "destination": "/admin.html" },
+    { "source": "/verifikasi",        "destination": "/verify.html" }
+  ]
+}
